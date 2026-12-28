@@ -1,0 +1,103 @@
+
+body {
+     font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', serif;/*typsnitt */
+         color:black;/* färgen på text */
+    padding-right:200px; /*gör mellanrum */
+    padding-left:200px;
+    background:url(bakgrund.webp); /* bakgrunds bilden */
+    font-size: 20px; /*text storlek*/
+}
+
+main {
+    background-color: beige;
+    justify-content:center;
+}
+
+.kakrecepten {
+    background-color: red;
+     justify-content: center; /* gör så att det är i mitten */
+    align-items: center; /* gör så att det är i mitten */
+    display: flex; /* gör så att det blir en linje */
+}
+
+.artiklar {
+
+    display: grid; /*gör det till en grid display*/ 
+    flex-wrap: wrap;
+    grid-template-columns: 1fr 1fr; /*delar upp gridden i tredjedelar */
+    gap: 24px; /* mellanrum */
+    margin-bottom:100px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ingridienser{
+    background-color: bisque;
+    padding: 20px;
+}
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding-bottom: 100px;
+    padding-left: 50px;
+    padding-top: 50px;
+    font-size: 24px;
+}
+
+.kakbild, .introbild {
+    max-width: 500px; /*ändrar storleken på bilderna*/
+    max-height: 400px;
+}
+
+.navigeringnamn {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.navigering {
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom:40px;
+}
+
+header {
+    background-color:red;
+    color: white;
+    padding-top: 30px;
+}
+.headerutseende {
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.knapp {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: white;
+  color: red;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  
+}
+
+.knapp:hover {
+  background-color: rgb(255, 166, 166);
+}
